@@ -1,0 +1,3 @@
+.env
+**/secrets.h
+!**/secrets.h.example
